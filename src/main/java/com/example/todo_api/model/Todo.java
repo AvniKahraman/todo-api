@@ -3,7 +3,7 @@ package com.example.todo_api.model;
 import com.example.todo_api.enums.Oncelik;
 import jakarta.persistence.*;
 import java.time.LocalDateTime;
-
+//Tabonun oluşturdum
 @Entity
 @Table(name="todos")
 public class Todo {
